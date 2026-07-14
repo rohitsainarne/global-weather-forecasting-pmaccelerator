@@ -1,0 +1,1 @@
+Place GlobalWeatherRepository.csv here (download from Kaggle) before running the pipeline. Generated files (weather_cleaned.csv, weather_with_anomalies.csv) will appear here after running src/01_data_cleaning.py and src/03_anomaly_detection.py.

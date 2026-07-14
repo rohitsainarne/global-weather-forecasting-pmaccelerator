@@ -1,0 +1,3 @@
+Forecasting & advanced analysis of the Global Weather Repository dataset (151K+ records, 268 cities) — data cleaning, EDA, anomaly detection, 8-model temperature forecasting with ensembling, and climate/air-quality/spatial analysis. Built for the PM Accelerator Data Science assessment.
+
+Suggested GitHub topics: data-science, time-series-forecasting, machine-learning, python, weather-data, anomaly-detection, eda
